@@ -1,6 +1,6 @@
 <a href="https://github-profile-views.dandcodes.workers.dev/go/site"><img src="assets/cards/hero.svg" alt="Dan Ditomaso, senior full-stack engineer in Toronto, Canada. I lead the Meshtastic web client. Stack: React + TypeScript, Python, Effect. Website: danditomaso.com." width="100%"></a>
 
-<img src="assets/cards/telemetry.svg" alt="GitHub telemetry, updated 1 Dec 2026: 1,408 contributions in the last year, a 12-day current streak (contributed on 12 of the last 14 days), longest streak 12 days, 296 merged PRs in meshtastic/web as its #1 contributor, 33 public repos, 886 stars on meshtastic/web, 22 followers." width="100%">
+<img src="assets/cards/telemetry.svg" alt="GitHub telemetry, updated 3 Dec 2026: 1,408 contributions in the last year, a 0-day current streak (contributed on 11 of the last 14 days), longest streak 12 days, 296 merged PRs in meshtastic/web as its #1 contributor, 33 public repos, 886 stars on meshtastic/web, 22 followers." width="100%">
 
 <img src="assets/cards/activity.svg" alt="Daily contributions over the last 6 months: 1,207 in total, peaking at 191 on Oct 17." width="100%">
 
